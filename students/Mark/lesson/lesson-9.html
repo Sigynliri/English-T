@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моя учебная страница</title>
+  <style>
+    :root {
+      --bg: #f5f6f8;
+      --surface: #ffffff;
+      --text: #263238;
+      --muted: #687780;
+      --accent: #527b83;
+      --border: #e3e8eb;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 32px 18px 56px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    main {
+      width: min(900px, 100%);
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 28px;
+      padding: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+    }
+
+    h1 { margin: 0 0 8px; font-size: clamp(1.7rem, 4vw, 2.3rem); }
+    h2 { margin: 0 0 16px; font-size: 1.35rem; }
+    p { margin: 8px 0; }
+    .subtitle, .hint { color: var(--muted); }
+
+    section {
+      margin: 20px 0;
+      padding: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+    }
+
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+    }
+
+    figure { margin: 0; }
+    figure img {
+      display: block;
+      width: 100%;
+      max-height: 340px;
+      object-fit: contain;
+      background: #f0f2f3;
+      border-radius: 12px;
+    }
+
+    figcaption {
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .media-item { margin: 18px 0 0; }
+    audio, video {
+      display: block;
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    video {
+      max-height: 480px;
+      background: #111;
+      border-radius: 12px;
+    }
+
+    @media (max-width: 520px) {
+      body { padding: 16px 10px 36px; }
+      header, section { padding: 19px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Название урока или страницы</h1>
+      <p class="subtitle">Короткое описание или инструкция для ученика.</p>
+    </header>
+
+    <section>
+      <h2>Картинки</h2>
+      <div class="image-grid">
+        <!-- Чтобы добавить картинку, скопируйте блок figure и замените путь и подпись. -->
+        <figure>
+          <img src="images/picture-1.jpg" alt="Описание картинки">
+          <figcaption>Подпись к первой картинке</figcaption>
+        </figure>
+
+        <figure>
+          <img src="images/picture-2.jpg" alt="Описание картинки">
+          <figcaption>Подпись ко второй картинке</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Аудио</h2>
+      <!-- Для каждого аудио скопируйте блок media-item и замените путь к файлу. -->
+      <div class="media-item">
+        <p><strong>Аудио 1 — название или задание</strong></p>
+        <audio controls preload="metadata">
+          <source src="audio/track-1.mp3" type="audio/mpeg">
+          Ваш браузер не поддерживает встроенный аудиоплеер.
+        </audio>
+      </div>
+
+      <div class="media-item">
+        <p><strong>Аудио 2 — название или задание</strong></p>
+        <audio controls preload="metadata">
+          <source src="audio/track-2.mp3" type="audio/mpeg">
+          Ваш браузер не поддерживает встроенный аудиоплеер.
+        </audio>
+      </div>
+    </section>
+
+    <section>
+      <h2>Видео</h2>
+      <div class="media-item">
+        <p><strong>Видео 1 — название или задание</strong></p>
+        <video controls playsinline preload="metadata">
+          <source src="video/video-1.mp4" type="video/mp4">
+          Ваш браузер не поддерживает встроенное воспроизведение видео.
+        </video>
+      </div>
+    </section>
+
+    <section>
+      <h2>Задание</h2>
+      <p>Здесь можно написать инструкцию, вопросы или добавить дополнительный текст.</p>
+    </section>
+  </main>
+</body>
+</html>
