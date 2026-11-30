@@ -51,34 +51,32 @@
       border-radius: 18px;
     }
 
-    .image-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 16px;
-    }
+.word-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 350px;
+  margin: 20px auto;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e3e8eb;
+  border-radius: 16px;
+}
 
-    figure { margin: 0; }
-    figure img {
-      display: block;
-      width: 100%;
-      max-height: 340px;
-      object-fit: contain;
-      background: #f0f2f3;
-      border-radius: 12px;
-    }
+.word-card img {
+  display: block;
+  width: 100%;
+  max-height: 280px;
+  object-fit: contain;
+  border-radius: 10px;
+}
 
-    figcaption {
-      margin-top: 7px;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .media-item { margin: 18px 0 0; }
-    audio, video {
-      display: block;
-      width: 100%;
-      margin-top: 10px;
-    }
+.word-card audio {
+  display: block;
+  width: 100%;
+}
 
     video {
       max-height: 480px;
@@ -95,44 +93,44 @@
 <body>
   <main>
     <header>
-      <h1>Название урока или страницы</h1>
-      <p class="subtitle">Короткое описание или инструкция для ученика.</p>
+      <h1>Letters D, E, F, G </h1>
+      <p class="subtitle">Listen, point and repeat </p>
     </header>
 
     <section>
-      <h2>Картинки</h2>
-      <div class="image-grid">
-        <!-- Чтобы добавить картинку, скопируйте блок figure и замените путь и подпись. -->
-        <figure>
-          <img src="images/picture-1.jpg" alt="Описание картинки">
-          <figcaption>Подпись к первой картинке</figcaption>
-        </figure>
+     <div class="word-gallery">
+  <div class="word-card">
+    <img src="/English-T/students/Mark/materials/dog.PNG" alt="Cat">
+    <audio controls>
+      <source src="audio/cat.mp3" type="audio/mpeg">
+    </audio>
+  </div>
 
-        <figure>
-          <img src="images/picture-2.jpg" alt="Описание картинки">
-          <figcaption>Подпись ко второй картинке</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section>
-      <h2>Аудио</h2>
-      <!-- Для каждого аудио скопируйте блок media-item и замените путь к файлу. -->
-      <div class="media-item">
-        <p><strong>Аудио 1 — название или задание</strong></p>
-        <audio controls preload="metadata">
-          <source src="audio/track-1.mp3" type="audio/mpeg">
-          Ваш браузер не поддерживает встроенный аудиоплеер.
-        </audio>
-      </div>
-
-      <div class="media-item">
-        <p><strong>Аудио 2 — название или задание</strong></p>
-        <audio controls preload="metadata">
-          <source src="audio/track-2.mp3" type="audio/mpeg">
-          Ваш браузер не поддерживает встроенный аудиоплеер.
-        </audio>
-      </div>
+  <div class="word-card">
+    <img src="/English-T/students/Mark/materials/egg.PNG" alt="Dog">
+    <audio controls>
+      <source src="audio/dog.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+       <div class="word-card">
+    <img src="/English-T/students/Mark/materials/Fish.PNG" alt="Dog">
+    <audio controls>
+      <source src="audio/dog.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+        <div class="word-card">
+    <img src="/English-T/students/Mark/materials/Fish.PNG" alt="Dog">
+    <audio controls>
+      <source src="audio/dog.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+         <div class="word-card">
+    <img src="/English-T/students/Mark/materials/Good.PNG" alt="Dog">
+    <audio controls>
+      <source src="audio/dog.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+</div>
     </section>
 
     <section>
